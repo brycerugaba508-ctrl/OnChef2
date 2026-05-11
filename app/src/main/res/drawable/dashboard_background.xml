@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Light Neutral Base -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#F8F9FA"/>
+        </shape>
+    </item>
+
+    <!-- Subtle Depth Highlight -->
+    <item>
+        <shape>
+            <gradient
+                android:centerX="50%"
+                android:centerY="0%"
+                android:gradientRadius="400dp"
+                android:startColor="#103B84F1"
+                android:endColor="#00000000"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Soft Bottom Ambient Shadow -->
+    <item>
+        <shape>
+            <gradient
+                android:centerX="50%"
+                android:centerY="100%"
+                android:gradientRadius="600dp"
+                android:startColor="#08000000"
+                android:endColor="#00000000"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

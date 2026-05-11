@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Layer: Deep Vibrant Blue -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:startColor="#1A237E"
+                android:endColor="#0D47A1"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Depth Layer 1: Top-Left Light Source -->
+    <item>
+        <shape>
+            <gradient
+                android:centerX="20%"
+                android:centerY="10%"
+                android:gradientRadius="600dp"
+                android:startColor="#30FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Depth Layer 2: Bottom-Right Glow -->
+    <item>
+        <shape>
+            <gradient
+                android:centerX="85%"
+                android:centerY="90%"
+                android:gradientRadius="500dp"
+                android:startColor="#25000000"
+                android:endColor="#00000000"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Subtle Texture/Grain simulation using a faint radial -->
+    <item>
+        <shape>
+            <gradient
+                android:centerX="50%"
+                android:centerY="50%"
+                android:gradientRadius="1000dp"
+                android:startColor="#10FFFFFF"
+                android:endColor="#00000000"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,42 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Spaghetti Carbonara",
+      "category": "dinner",
+      "calories": 450,
+      "prep_time": 10,
+      "cook_time": 15,
+      "ingredients": "Spaghetti, Eggs, Guanciale, Pecorino Romano, Pepper",
+      "instructions": "1. Boil pasta. 2. Fry guanciale. 3. Mix eggs and cheese. 4. Combine everything."
+    },
+    {
+      "id": 2,
+      "name": "Chicken Salad",
+      "category": "lunch",
+      "calories": 320,
+      "prep_time": 15,
+      "cook_time": 0,
+      "ingredients": "Chicken breast, Lettuce, Croutons, Caesar dressing",
+      "instructions": "1. Chop lettuce. 2. Slice chicken. 3. Toss with dressing."
+    }
+  ],
+  "users": [
+    {
+      "email": "user@example.com",
+      "first_name": "John",
+      "last_name": "Doe",
+      "level": 5,
+      "stellar_points": 450
+    }
+  ],
+  "food_logs": [
+    {
+      "id": 1,
+      "food_name": "Apple",
+      "meal_type": "snack",
+      "calories": 95,
+      "date": "2026-05-08"
+    }
+  ]
+}

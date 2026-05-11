@@ -1,0 +1,34 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Spaghetti Carbonara",
+      "category": "dinner",
+      "calories": 450,
+      "preparation_time": 10,
+      "cooking_time": 15,
+      "description": "A classic Italian pasta dish.",
+      "ingredients": "Spaghetti, Eggs, Guanciale, Pecorino Romano, Pepper",
+      "instructions": "1. Boil pasta. 2. Fry guanciale. 3. Mix eggs and cheese. 4. Combine everything.",
+      "protein": 20.0,
+      "carbs": 60.0,
+      "fat": 15.0,
+      "servings": 2
+    },
+    {
+      "id": 2,
+      "name": "Chicken Salad",
+      "category": "lunch",
+      "calories": 320,
+      "preparation_time": 15,
+      "cooking_time": 0,
+      "description": "Healthy and fresh chicken salad.",
+      "ingredients": "Chicken breast, Lettuce, Croutons, Caesar dressing",
+      "instructions": "1. Chop lettuce. 2. Slice chicken. 3. Toss with dressing.",
+      "protein": 30.0,
+      "carbs": 10.0,
+      "fat": 8.0,
+      "servings": 1
+    }
+  ]
+}
